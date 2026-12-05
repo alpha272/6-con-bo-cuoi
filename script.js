@@ -92,8 +92,8 @@ const members = [
         nickname: "Bò 5",
         role: "Tổng hợp Tài liệu & Số liệu",
         studentId: "26127426",
-        introduction: "[MẪU - Giới thiệu bản thân thành viên 5: Cẩn thận, tỉ mỉ, giữ vai trò thư ký của cả đội.]",
-        hobbies: "[MẪU - Sở thích: Sắp xếp sổ tay, cà phê, nghe podcast...]",
+        introduction: "Tích cực, tham gia sáng tạo ý tưởng, tích cực trong mọi hoạt động của nhóm.",
+        hobbies: "Chơi game, làm toán đi ngắm cảnh vào lúc chiều.",
         strengths: "[MẪU - Điểm mạnh: Soạn thảo Word, xử lý Excel, tổng hợp thông tin...]",
         tasks: "[MẪU - Nhiệm vụ trong nhóm: Ghi biên bản họp nhóm và hoàn thiện báo cáo Word/Excel.]",
         extraInfo: "[MẪU - Thông tin bổ sung: Lớp/Khoa hoặc sở thích đặc biệt]"
