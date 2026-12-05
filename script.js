@@ -9,8 +9,8 @@ const groupInfo = {
     name: "6 CON BÒ CƯỜI",
     logo: "images/group-logo.png",      // <-- THAY ĐƯỜNG DẪN ẢNH LOGO NHÓM
     cover: "images/group-photo.jpg",    // <-- THAY ĐƯỜNG DẪN ẢNH TẬP THỂ NHÓM
-    slogan: "[MẪU - THAY SLOGAN CỦA NHÓM TẠI ĐÂY: Ví dụ - Vui hết nấc, làm hết sức, bứt phá mọi giới hạn!]",
-    description: "[MẪU - THAY ĐOẠN GIỚI THIỆU NGẮN Ở HERO TẠI ĐÂY: Hãy viết 2-3 câu mô tả ngắn gọn về tập thể 6 thành viên năng động, hài hước và đầy nhiệt huyết của nhóm bạn.]",
+    slogan: "6 Cá tính- Một nụ cười - Vạn Ý Tưởng",
+    description: "Nhóm 08 là một tập thể gồm 6 thành viên với 6 cá tính, màu sắc và các thế mạnh khác nhau. Với tinh thần đoàn kết, nhiệt huyết và không ngại thử thách, mỗi thành viên đều góp một phần sức lực để cùng nhau học hỏi, phát triển và chinh phục những mục tiêu chung. Dù đôi lúc có những ý kiến trái chiều, nhưng chính sự khác biệt ấy lại làm nên nét đặc biệt của nhóm.",
     detailedIntro: "[MẪU - THAY ĐOẠN GIỚI THIỆU CHI TIẾT TRONG MỤC VỀ CHÚNG TÔI TẠI ĐÂY: Kể về cơ duyên 6 thành viên gặp nhau, tinh thần đoàn kết khi thực hiện các dự án môn học, tiểu phẩm và các hoạt động ngoại khóa cùng nhau.]"
 };
 
@@ -20,30 +20,30 @@ const aboutPillars = [
         icon: "🎯",
         accent: "yellow", // Chọn: "yellow", "green", hoặc "orange"
         title: "Mục tiêu của nhóm",
-        content: "[MẪU - THAY MỤC TIÊU NHÓM TẠI ĐÂY: Hoàn thành xuất sắc các đồ án học tập, tạo ra sản phẩm sáng tạo và lưu giữ thật nhiều kỷ niệm đẹp.]"
+        content: "Hoàn thành đồ án học tập, tạo ra sản phẩm sáng tạo và lưu giữ thật nhiều kỷ niệm đẹp.]"
     },
     {
         icon: "🔥",
         accent: "green",
         title: "Tinh thần tập thể",
-        content: "[MẪU - THAY TINH THẦN NHÓM TẠI ĐÂY: Luôn lắng nghe, hỗ trợ lẫn nhau đúng lúc, vui vẻ hết mình nhưng kỷ luật khi làm việc.]"
+        content: "Luôn lắng nghe, hỗ trợ lẫn nhau đúng lúc, vui vẻ hết mình nhưng kỷ luật khi làm việc.]"
     },
     {
         icon: "💡",
         accent: "orange",
         title: "Phương châm hoạt động",
-        content: "[MẪU - THAY PHƯƠNG CHÂM TẠI ĐÂY: Đã không làm thì thôi, đã làm là phải chỉn chu, sáng tạo và mang lại tiếng cười tích cực.]"
+        content: "Đã không làm thì thôi, đã làm là phải chỉn chu, sáng tạo và mang lại tiếng cười tích cực.]"
     }
 ];
 
 // ===== 3. THÔNG TIN 6 THÀNH VIÊN (SỬA ĐẦY ĐỦ CHO TỪNG NGƯỜI) =====
 const members = [
     {
-        name: "THAY_HỌ_TÊN_THÀNH_VIÊN_1",
+        name: "Mạch Chấn Huy",
         image: "images/member-1.jpg",               // <-- THAY ẢNH ĐẠI DIỆN THÀNH VIÊN 1
-        nickname: "THAY_BIỆT_DANH_1",
-        role: "Nhóm trưởng / Điều phối",
-        studentId: "MSSV_MẪU_001",
+        nickname: "Bò 1",
+        role: "Nhóm trưởng",
+        studentId: "26127174",
         introduction: "[MẪU - Giới thiệu bản thân thành viên 1: Tính cách, định hướng cá nhân hoặc câu nói cửa miệng.]",
         hobbies: "[MẪU - Sở thích: Nghe nhạc, chụp ảnh, thể thao...]",
         strengths: "[MẪU - Điểm mạnh: Lãnh đạo, lên kế hoạch, thuyết trình...]",
@@ -51,11 +51,11 @@ const members = [
         extraInfo: "[MẪU - Thông tin bổ sung: Lớp/Khoa hoặc thành tích nổi bật]"
     },
     {
-        name: "THAY_HỌ_TÊN_THÀNH_VIÊN_2",
+        name: "Lê Minh Chiến",
         image: "images/member-2.jpg",               // <-- THAY ẢNH ĐẠI DIỆN THÀNH VIÊN 2
-        nickname: "THAY_BIỆT_DANH_2",
-        role: "Biên kịch / Ý tưởng",
-        studentId: "MSSV_MẪU_002",
+        nickname: "Bò 2",
+        role: "(Tự điền)",
+        studentId: "26127060",
         introduction: "[MẪU - Giới thiệu bản thân thành viên 2: Người chuyên nghĩ ra các kịch bản hài hước cho nhóm.]",
         hobbies: "[MẪU - Sở thích: Viết lách, xem phim, đọc truyện...]",
         strengths: "[MẪU - Điểm mạnh: Sáng tạo nội dung, viết kịch bản, bắt trend nhanh...]",
@@ -63,11 +63,11 @@ const members = [
         extraInfo: "[MẪU - Thông tin bổ sung: Cung hoàng đạo / Châm ngôn sống]"
     },
     {
-        name: "THAY_HỌ_TÊN_THÀNH_VIÊN_3",
+        name: "Huỳnh Nhật Nam",
         image: "images/member-3.jpg",               // <-- THAY ẢNH ĐẠI DIỆN THÀNH VIÊN 3
-        nickname: "THAY_BIỆT_DANH_3",
-        role: "Thiết kế / Hình ảnh",
-        studentId: "MSSV_MẪU_003",
+        nickname: "Bò 3",
+        role: "Tự điền",
+        studentId: "26127299",
         introduction: "[MẪU - Giới thiệu bản thân thành viên 3: Đam mê màu sắc, thẩm mỹ và chụp ảnh dìm hàng đồng đội.]",
         hobbies: "[MẪU - Sở thích: Thiết kế đồ họa, vẽ, du lịch...]",
         strengths: "[MẪU - Điểm mạnh: Canva, Photoshop, dựng slide đẹp...]",
@@ -75,11 +75,11 @@ const members = [
         extraInfo: "[MẪU - Thông tin bổ sung: Lớp/Khoa hoặc link portfolio]"
     },
     {
-        name: "THAY_HỌ_TÊN_THÀNH_VIÊN_4",
+        name: "Nguyễn Quốc Phú",
         image: "images/member-4.jpg",               // <-- THAY ẢNH ĐẠI DIỆN THÀNH VIÊN 4
-        nickname: "THAY_BIỆT_DANH_4",
-        role: "Quay & Dựng Video",
-        studentId: "MSSV_MẪU_004",
+        nickname: "Bò 4",
+        role: "Tự điền",
+        studentId: "26127359",
         introduction: "[MẪU - Giới thiệu bản thân thành viên 4: Chuyên gia đứng sau ống kính cho các tiểu phẩm của nhóm.]",
         hobbies: "[MẪU - Sở thích: Quay vlog, edit video, công nghệ...]",
         strengths: "[MẪU - Điểm mạnh: CapCut, Premiere, chọn góc máy đẹp...]",
@@ -87,11 +87,11 @@ const members = [
         extraInfo: "[MẪU - Thông tin bổ sung: Thiết bị hay dùng / Sở trường]"
     },
     {
-        name: "THAY_HỌ_TÊN_THÀNH_VIÊN_5",
+        name: "Phạm Minh Thành",
         image: "images/member-5.jpg",               // <-- THAY ẢNH ĐẠI DIỆN THÀNH VIÊN 5
-        nickname: "THAY_BIỆT_DANH_5",
+        nickname: "Bò 5",
         role: "Tổng hợp Tài liệu & Số liệu",
-        studentId: "MSSV_MẪU_005",
+        studentId: "26127426",
         introduction: "[MẪU - Giới thiệu bản thân thành viên 5: Cẩn thận, tỉ mỉ, giữ vai trò thư ký của cả đội.]",
         hobbies: "[MẪU - Sở thích: Sắp xếp sổ tay, cà phê, nghe podcast...]",
         strengths: "[MẪU - Điểm mạnh: Soạn thảo Word, xử lý Excel, tổng hợp thông tin...]",
@@ -99,11 +99,11 @@ const members = [
         extraInfo: "[MẪU - Thông tin bổ sung: Lớp/Khoa hoặc sở thích đặc biệt]"
     },
     {
-        name: "THAY_HỌ_TÊN_THÀNH_VIÊN_6",
+        name: "Phạm Hoàng Anh Tú",
         image: "images/member-6.jpg",               // <-- THAY ẢNH ĐẠI DIỆN THÀNH VIÊN 6
-        nickname: "THAY_BIỆT_DANH_6",
+        nickname: "Bò 6",
         role: "Diễn viên chính / Hoạt náo",
-        studentId: "MSSV_MẪU_006",
+        studentId: "26127489",
         introduction: "[MẪU - Giới thiệu bản thân thành viên 6: Cây hài không thể thiếu giúp cả nhóm luôn tràn ngập tiếng cười.]",
         hobbies: "[MẪU - Sở thích: Diễn xuất, ca hát, giao lưu kết bạn...]",
         strengths: "[MẪU - Điểm mạnh: Biểu cảm tự nhiên, tự tin trước đám đông...]",
@@ -117,11 +117,11 @@ const members = [
 // LẪN đường dẫn file video trực tiếp (ví dụ: "videos/tieu-pham-1.mp4")
 const videos = [
     {
-        title: "[MẪU] Tiểu phẩm 1: THAY_TÊN_VIDEO_TẠI_ĐÂY",
-        url: "THAY_LINK_YOUTUBE_HOẶC_VIDEO_MP4_TẠI_ĐÂY", // Ví dụ: "https://www.youtube.com/watch?v=dQw4w9WgXcQ" hoặc "videos/tieu-pham.mp4"
-        duration: "05:30",
+        title: "Người Nhắc Nhở Vô Hình",
+        url: "https://www.youtube.com/watch?v=Tg7gT9Txp8E", // Ví dụ: "https://www.youtube.com/watch?v=dQw4w9WgXcQ" hoặc "videos/tieu-pham.mp4"
+        duration: "04:42",
         category: "Tiểu phẩm chính",
-        description: "[MẪU - Mô tả nội dung video 1: Kể tóm tắt câu chuyện tiểu phẩm, thông điệp truyền tải và hậu trường vui nhộn của 6 thành viên.]"
+        description: "Tiểu phẩm người nhắc nhở vô hình vừa để giới thiệu sản phẩm vừa muốn gởi gắm về giá trị và ý thức cho người xem về ý thức khi tham gia giao thông"
     },
     {
         title: "[MẪU] Video 2: Hậu trường & Khoảnh khắc vui của 6 CON BÒ CƯỜI",
