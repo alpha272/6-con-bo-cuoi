@@ -11,7 +11,7 @@ const groupInfo = {
     cover: "images/group-photo.jpg",    // <-- THAY ĐƯỜNG DẪN ẢNH TẬP THỂ NHÓM
     slogan: "6 Cá tính- Một nụ cười - Vạn Ý Tưởng",
     description: "Nhóm 08 là một tập thể gồm 6 thành viên với 6 cá tính, màu sắc và các thế mạnh khác nhau. Với tinh thần đoàn kết, nhiệt huyết và không ngại thử thách, mỗi thành viên đều góp một phần sức lực để cùng nhau học hỏi, phát triển và chinh phục những mục tiêu chung. Dù đôi lúc có những ý kiến trái chiều, nhưng chính sự khác biệt ấy lại làm nên nét đặc biệt của nhóm.",
-    detailedIntro: "[MẪU - THAY ĐOẠN GIỚI THIỆU CHI TIẾT TRONG MỤC VỀ CHÚNG TÔI TẠI ĐÂY: Kể về cơ duyên 6 thành viên gặp nhau, tinh thần đoàn kết khi thực hiện các dự án môn học, tiểu phẩm và các hoạt động ngoại khóa cùng nhau.]"
+    detailedIntro: "Nhóm được thành lập một cách tình cờ với cái tên 6 con bò cười với mong muốn là và cười vừa hoàn thành tốt nhiệm vụ được giao"
 };
 
 // ===== 2. CÁC CARD GIỚI THIỆU (MỤC TIÊU - TINH THẦN - PHƯƠNG CHÂM) =====
@@ -20,19 +20,19 @@ const aboutPillars = [
         icon: "🎯",
         accent: "yellow", // Chọn: "yellow", "green", hoặc "orange"
         title: "Mục tiêu của nhóm",
-        content: "Hoàn thành đồ án học tập, tạo ra sản phẩm sáng tạo và lưu giữ thật nhiều kỷ niệm đẹp.]"
+        content: "Hoàn thành đồ án học tập, tạo ra sản phẩm sáng tạo và lưu giữ thật nhiều kỷ niệm đẹp."
     },
     {
         icon: "🔥",
         accent: "green",
         title: "Tinh thần tập thể",
-        content: "Luôn lắng nghe, hỗ trợ lẫn nhau đúng lúc, vui vẻ hết mình nhưng kỷ luật khi làm việc.]"
+        content: "Luôn lắng nghe, hỗ trợ lẫn nhau đúng lúc, vui vẻ hết mình nhưng kỷ luật khi làm việc."
     },
     {
         icon: "💡",
         accent: "orange",
         title: "Phương châm hoạt động",
-        content: "Đã không làm thì thôi, đã làm là phải chỉn chu, sáng tạo và mang lại tiếng cười tích cực.]"
+        content: "Đã không làm thì thôi, đã làm thì phải mang lại tiếng cười tích cực."
     }
 ];
 
@@ -41,74 +41,76 @@ const members = [
     {
         name: "Mạch Chấn Huy",
         image: "images/member-1.jpg",               // <-- THAY ẢNH ĐẠI DIỆN THÀNH VIÊN 1
-        nickname: "Bò trưởng",
+        nickname: "Bò Trưởng",
         role: "Nhóm trưởng",
         studentId: "26127174",
-        introduction: "[MẪU - Giới thiệu bản thân thành viên 1: Tính cách, định hướng cá nhân hoặc câu nói cửa miệng.]",
-        hobbies: "[MẪU - Sở thích: Nghe nhạc, chụp ảnh, thể thao...]",
-        strengths: "[MẪU - Điểm mạnh: Lãnh đạo, lên kế hoạch, thuyết trình...]",
-        tasks: "[MẪU - Nhiệm vụ trong nhóm: Phân công công việc, kiểm tra tiến độ và kết nối mọi người.]",
-        extraInfo: "[MẪU - Thông tin bổ sung: Lớp/Khoa hoặc thành tích nổi bật]"
-    },
-    {
-        name: "Lê Minh Chiến",
-        image: "images/member-2.jpg",               // <-- THAY ẢNH ĐẠI DIỆN THÀNH VIÊN 2
-        nickname: "Bò 2",
-        role: "(Tự điền)",
-        studentId: "26127060",
-        introduction: "[MẪU - Giới thiệu bản thân thành viên 2: Người chuyên nghĩ ra các kịch bản hài hước cho nhóm.]",
-        hobbies: "[MẪU - Sở thích: Nghe nhạc, xem phim, đọc truyện...]",
-        strengths: "[MẪU - Điểm mạnh: Sáng tạo nội dung, viết kịch bản, bắt trend nhanh...]",
-        tasks: "[MẪU - Nhiệm vụ trong nhóm: Xây dựng kịch bản tiểu phẩm và nội dung thuyết trình.]",
-        extraInfo: "[MẪU - Thông tin bổ sung: Cung hoàng đạo / Châm ngôn sống]"
-    },
-    {
-        name: "Huỳnh Nhật Nam",
-        image: "images/member-3.jpg",               // <-- THAY ẢNH ĐẠI DIỆN THÀNH VIÊN 3
-        nickname: "Bò 3",
-        role: "Tự điền",
-        studentId: "26127299",
-        introduction: "[MẪU - Giới thiệu bản thân thành viên 3: Đam mê màu sắc, thẩm mỹ và chụp ảnh dìm hàng đồng đội.]",
-        hobbies: "[MẪU - Sở thích: Thiết kế đồ họa, vẽ, du lịch...]",
-        strengths: "[MẪU - Điểm mạnh: Canva, Photoshop, dựng slide đẹp...]",
-        tasks: "[MẪU - Nhiệm vụ trong nhóm: Thiết kế poster, slide và chỉnh sửa hình ảnh hoạt động.]",
-        extraInfo: "[MẪU - Thông tin bổ sung: Lớp/Khoa hoặc link portfolio]"
+        introduction: "Là một người hướng nội học lớp 26C05",
+        hobbies: "Thể thao, nghe nhạc",
+        strengths: "Không có điểm yếu",
+        tasks: "Phân công công việc, kiểm tra tiến độ và kết nối mọi người.",
+        extraInfo: "Điểm yếu là ko có điểm mạnh"
     },
     {
         name: "Nguyễn Quốc Phú",
         image: "images/member-4.jpg",               // <-- THAY ẢNH ĐẠI DIỆN THÀNH VIÊN 4
-        nickname: "Bò 4",
-        role: "Tự điền",
+        nickname: "Bò Điên",
+        role: "Thành Viên",
         studentId: "26127359",
-        introduction: "[MẪU - Giới thiệu bản thân thành viên 4: Chuyên gia đứng sau ống kính cho các tiểu phẩm của nhóm.]",
-        hobbies: "[MẪU - Sở thích: Quay vlog, edit video, công nghệ...]",
-        strengths: "[MẪU - Điểm mạnh: CapCut, Premiere, chọn góc máy đẹp...]",
-        tasks: "[MẪU - Nhiệm vụ trong nhóm: Quay phim, hậu kỳ âm thanh và dựng video hoàn chỉnh.]",
-        extraInfo: "[MẪU - Thông tin bổ sung: Thiết bị hay dùng / Sở trường]"
+        introduction: "Phú Ngao(asernal).",
+        hobbies: "Thích chơi phi phai",
+        strengths: "Hợp tác tốt với các thành viên trong nhóm - nhiều ý tưởng thú vị",
+        tasks: "-Đóng phim, cải tiến kịch bản - đảm nhân vai trò thuyết trình của nhóm",
+        extraInfo: "chơi phi phai dở"
+        
+    },
+    {
+        name: "Huỳnh Nhật Nam",
+        image: "images/member-3.jpg",               // <-- THAY ẢNH ĐẠI DIỆN THÀNH VIÊN 3
+        nickname: "Bò ít nói",
+        role: "Thành Viên",
+        studentId: "26127299",
+        introduction: "Thành viên bí ấn nhất của nhóm lúc nào cx có mặt nhưng mà ko thấy đâu",
+        hobbies: "Ngủ",
+        strengths: "Đóng góp nhiều ý tưởng thú vị cho nhóm",
+        tasks: "Đóng góp ý tưởng kịch bản video - đóng phim - làm web",
+        extraInfo: "Quá bí ẩn không biết thêm thông tin gì"
+    },
+    {
+        name: "Lê Minh Chiến",
+        image: "images/member-2.jpg",               // <-- THAY ẢNH ĐẠI DIỆN THÀNH VIÊN 2
+        nickname: "Bò Bắt Cóc",
+        role: "Thành Viên",
+        studentId: "26127060",
+        introduction: "Đang cập nhật giới thiệu (3 năm trc)",
+        hobbies: "nghe nhạc, đọc sách, thể thao ôg",
+        strengths: "Tiết kiệm năng lượng cho Trái Đất bằng cách nằm yên một chỗ.",
+        tasks: "Thiết kế sản phẩm - đóng phim - làm website",
+        extraInfo: "Ma Kết"
+        
     },
     {
         name: "Phạm Minh Thành",
         image: "images/member-5.jpg",               // <-- THAY ẢNH ĐẠI DIỆN THÀNH VIÊN 5
-        nickname: "Bò 5",
-        role: "Tổng hợp Tài liệu & Số liệu",
+        nickname: "Bò biết bay",
+        role: "Thành viên",
         studentId: "26127426",
-        introduction: "Tích cực, tham gia sáng tạo ý tưởng, tích cực trong mọi hoạt động của nhóm.",
-        hobbies: "Chơi game, làm toán đi ngắm cảnh vào lúc chiều.",
-        strengths: "[MẪU - Điểm mạnh: Soạn thảo Word, xử lý Excel, tổng hợp thông tin...]",
-        tasks: "[MẪU - Nhiệm vụ trong nhóm: Ghi biên bản họp nhóm và hoàn thiện báo cáo Word/Excel.]",
-        extraInfo: "[MẪU - Thông tin bổ sung: Lớp/Khoa hoặc sở thích đặc biệt]"
+        introduction: "Nói nhiều nhất nhóm 08",
+        hobbies: "Thích chơi game",
+        strengths: "Đóng góp ý tưởng cho nhóm - Báo deadline cho nhóm",
+        tasks: "Làm web - Lên ý tưởng video - Đóng phim",
+        extraInfo: "Không có thời gian chơi game"
     },
     {
         name: "Phạm Hoàng Anh Tú",
         image: "images/member-6.jpg",               // <-- THAY ẢNH ĐẠI DIỆN THÀNH VIÊN 6
-        nickname: "Bò 6",
-        role: "Diễn viên chính / Hoạt náo",
+        nickname: "Bò viên",
+        role: "Thành viên",
         studentId: "26127489",
-        introduction: "[MẪU - Giới thiệu bản thân thành viên 6: Cây hài không thể thiếu giúp cả nhóm luôn tràn ngập tiếng cười.]",
-        hobbies: "[MẪU - Sở thích: Diễn xuất, ca hát, giao lưu kết bạn...]",
-        strengths: "[MẪU - Điểm mạnh: Biểu cảm tự nhiên, tự tin trước đám đông...]",
-        tasks: "[MẪU - Nhiệm vụ trong nhóm: Đảm nhận vai diễn điểm nhấn trong tiểu phẩm và khuấy động phong trào.]",
-        extraInfo: "[MẪU - Thông tin bổ sung: Tài lẻ đặc biệt]"
+        introduction: "Tính cách vui vẻ, năng động, hòa đồng, dễ nói chuyện, đam mê những điều sáng tạo và mới mẻ",
+        hobbies: "Nghe nhạc và xem phim vào thời gian rảnh",
+        strengths: "Cẩn thận và tỉ mỉ",
+        tasks: "Đóng góp ý tưởng - thiết kế poster - Tạo mô hình sản phẩm",
+        extraInfo: "Thành viên 26C05 khoa CNTT"
     }
 ];
 
@@ -117,18 +119,11 @@ const members = [
 // LẪN đường dẫn file video trực tiếp (ví dụ: "videos/tieu-pham-1.mp4")
 const videos = [
     {
-        title: "Người Nhắc Nhở Vô Hình",
+        title: "Người Nhắc Nhở Vô Hình - Nhóm 08 - 26C05",
         url: "https://www.youtube.com/watch?v=Tg7gT9Txp8E", // Ví dụ: "https://www.youtube.com/watch?v=dQw4w9WgXcQ" hoặc "videos/tieu-pham.mp4"
         duration: "04:42",
         category: "Tiểu phẩm chính",
         description: "Tiểu phẩm người nhắc nhở vô hình vừa để giới thiệu sản phẩm vừa muốn gởi gắm về giá trị và ý thức cho người xem về ý thức khi tham gia giao thông"
-    },
-    {
-        title: "[MẪU] Video 2: Hậu trường & Khoảnh khắc vui của 6 CON BÒ CƯỜI",
-        url: "THAY_LINK_YOUTUBE_HOẶC_VIDEO_MP4_2_TẠI_ĐÂY",
-        duration: "03:15",
-        category: "Hậu trường (Behind The Scenes)",
-        description: "[MẪU - Mô tả nội dung video 2: Những cảnh quay lỗi hài hước và quá trình tập luyện cùng nhau.]"
     }
 ];
 
@@ -136,64 +131,54 @@ const videos = [
 const activities = [
     {
         image: "images/activity-1.jpg",             // <-- THAY ẢNH HOẠT ĐỘNG 1
-        caption: "[MẪU - Chú thích ảnh 1: Buổi họp nhóm đầu tiên lên ý tưởng dự án]"
+        caption: "Ảnh 1 - Mô hình sản phẩm CAMERA edge AI của nhóm"
     },
     {
         image: "images/activity-2.jpg",             // <-- THAY ẢNH HOẠT ĐỘNG 2
-        caption: "[MẪU - Chú thích ảnh 2: Cả nhóm cùng tập dượt kịch bản tiểu phẩm]"
+        caption: "Ảnh 2 - Nhóm thuyết trình về mindmap"
     },
     {
         image: "images/activity-3.jpg",             // <-- THAY ẢNH HOẠT ĐỘNG 3
-        caption: "[MẪU - Chú thích ảnh 3: Giờ giải lao nạp năng lượng với trà sữa]"
+        caption: "Ảnh 3 - Giây phút cuối cùng của sản phẩm nhóm trong hoạt động thả trứng"
     },
     {
         image: "images/activity-4.jpg",             // <-- THAY ẢNH HOẠT ĐỘNG 4
-        caption: "[MẪU - Chú thích ảnh 4: Bấm máy ghi hình ngoại cảnh cùng 6 thành viên]"
+        caption: "Ảnh 4 - Sản phẩm và kết quả hoạt động thả trứng"
     },
     {
         image: "images/activity-5.jpg",             // <-- THAY ẢNH HOẠT ĐỘNG 5
-        caption: "[MẪU - Chú thích ảnh 5: Hoàn thiện sản phẩm và kiểm tra trước ngày nộp]"
+        caption: "Ảnh 5: Mô hình cầu trong hoạt động xây cầu"
     },
     {
         image: "images/activity-6.jpg",             // <-- THAY ẢNH HOẠT ĐỘNG 6
-        caption: "[MẪU - Chú thích ảnh 6: Kỷ niệm đáng nhớ sau buổi báo cáo thành công]"
+        caption: "Ảnh 6 - Poster của nhóm"
     }
 ];
 
 // ===== 6. ĐƯỜNG DẪN TÀI LIỆU CỦA NHÓM (BẠN DÁN LINK GOOGLE DRIVE / ONEDRIVE VÀO ĐÂY) =====
-const WORD_FILE_URL = "THAY_LINK_FILE_WORD_TẠI_ĐÂY";
-const EXCEL_FILE_URL = "THAY_LINK_FILE_EXCEL_TẠI_ĐÂY";
+const WORD_FILE_URL = "https://docs.google.com/document/d/1und56mO2clesU91FvFtcoeQPKtx2zhuFN2P9Nf-rIV0/edit?tab=t.0";
+const EXCEL_FILE_URL = "https://docs.google.com/spreadsheets/d/1ZYIvjzcGw5eNdSwNfDByBooPNevwcEpHvWLkNybq46g/edit?gid=841161380#gid=841161380";
 
 const documentsInfo = [
     {
         type: "word",
-        badge: "DOCX • BÁO CÁO",
-        title: "Tài liệu Word (.docx) - Báo cáo nhóm",
-        description: "[MẪU - Mô tả file Word: Tổng hợp kế hoạch triển khai, kịch bản tiểu phẩm, phân công nhiệm vụ và báo cáo kết quả của nhóm 6 CON BÒ CƯỜI.]",
+        badge: "DOCX",
+        title: "Biển bản thành lập nhóm",
+        description: "Biên bản thành lập của nhóm 08",
         url: WORD_FILE_URL
     },
     {
         type: "excel",
-        badge: "XLSX • BẢNG TÍNH",
+        badge: "XLSX",
         title: "Bảng tính Excel (.xlsx) - Dữ liệu & Tiến độ",
-        description: "[MẪU - Mô tả file Excel: Bảng theo dõi tiến độ công việc, chấm công đóng góp của 6 thành viên và bảng dự trù kinh phí hoạt động.]",
+        description: "Bảng kế hoạch - Gantt Chart nhóm 08",
         url: EXCEL_FILE_URL
     }
 ];
 
-// ===== 7. THÔNG TIN LIÊN HỆ & MẠNG XÃ HỘI Ở FOOTER =====
+// ===== 7. THÔNG TIN Ở FOOTER =====
 const footerInfo = {
-    shortIntro: "[MẪU - Giới thiệu ngắn ở Footer: Website lưu giữ dấu ấn, sản phẩm và tài liệu chính thức của nhóm 6 CON BÒ CƯỜI năm 2026.]",
-    contacts: [
-        "Email: thay_email_nhom@example.com",
-        "Trường / Lớp: THAY_TEN_TRUONG_LOP_TAI_DAY",
-        "Địa điểm: THAY_DIA_DIEM_TAI_DAY"
-    ],
-    socials: [
-        { label: "Facebook Nhóm", url: "THAY_LINK_FACEBOOK" },
-        { label: "YouTube", url: "THAY_LINK_YOUTUBE" },
-        { label: "TikTok", url: "THAY_LINK_TIKTOK" }
-    ]
+    shortIntro: "Website lưu giữ dấu ấn, sản phẩm của nhóm 6 CON BÒ CƯỜI năm 2026."
 };
 
 
@@ -462,24 +447,26 @@ function renderVideos() {
 
     if (!videos.length) return;
 
-    if (videos.length === 1) {
-        playlistWrapper.style.display = "none";
-    } else {
-        playlistWrapper.style.display = "block";
-        playlistEl.innerHTML = "";
-        videos.forEach((vid, index) => {
-            const item = document.createElement("button");
-            item.className = `playlist-item ${index === 0 ? "active" : ""}`;
-            item.innerHTML = `
-                <span class="playlist-play-dot">▶</span>
-                <div>
-                    <div class="playlist-item-title">${vid.title}</div>
-                    <div class="playlist-item-meta">${vid.category || "Video"} • ${vid.duration || ""}</div>
-                </div>
-            `;
-            item.addEventListener("click", () => loadVideo(index));
-            playlistEl.appendChild(item);
-        });
+    if (playlistWrapper && playlistEl) {
+        if (videos.length === 1) {
+            playlistWrapper.style.display = "none";
+        } else {
+            playlistWrapper.style.display = "block";
+            playlistEl.innerHTML = "";
+            videos.forEach((vid, index) => {
+                const item = document.createElement("button");
+                item.className = `playlist-item ${index === 0 ? "active" : ""}`;
+                item.innerHTML = `
+                    <span class="playlist-play-dot">▶</span>
+                    <div>
+                        <div class="playlist-item-title">${vid.title}</div>
+                        <div class="playlist-item-meta">${vid.category || "Video"} • ${vid.duration || ""}</div>
+                    </div>
+                `;
+                item.addEventListener("click", () => loadVideo(index));
+                playlistEl.appendChild(item);
+            });
+        }
     }
 
     loadVideo(0);
@@ -615,27 +602,6 @@ function renderFooter() {
     document.getElementById("footer-name").textContent = groupInfo.name;
     document.getElementById("footer-desc").textContent = footerInfo.shortIntro;
     setImageWithFallback(document.getElementById("footer-logo"), groupInfo.logo, groupInfo.logo, "#FFF3C4", "#22C55E");
-
-    const contactList = document.getElementById("footer-contact");
-    contactList.innerHTML = footerInfo.contacts.map((c) => `<li>${c}</li>`).join("");
-
-    const socialContainer = document.getElementById("footer-social");
-    socialContainer.innerHTML = "";
-    footerInfo.socials.forEach((soc) => {
-        const a = document.createElement("a");
-        a.className = "social-pill";
-        a.href = soc.url;
-        a.target = "_blank";
-        a.rel = "noopener noreferrer";
-        a.textContent = soc.label;
-        a.addEventListener("click", (e) => {
-            if (isPlaceholderValue(soc.url)) {
-                e.preventDefault();
-                showToast(`Hãy thay đường dẫn "${soc.label}" trong mảng footerInfo ở script.js!`);
-            }
-        });
-        socialContainer.appendChild(a);
-    });
 }
 
 // =========================================================================
