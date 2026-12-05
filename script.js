@@ -82,7 +82,7 @@ const members = [
         role: "Thành Viên",
         studentId: "26127060",
         introduction: "Đang cập nhật giới thiệu (3 năm trc)",
-        hobbies: "nghe nhạc, đọc sách, thể thao ôg",
+        hobbies: "Nghe nhạc, đọc sách, thể thao ",
         strengths: "Tiết kiệm năng lượng cho Trái Đất bằng cách nằm yên một chỗ.",
         tasks: "Thiết kế sản phẩm - đóng phim - làm website",
         extraInfo: "Ma Kết"
