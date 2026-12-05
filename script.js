@@ -57,7 +57,7 @@ const members = [
         role: "(Tự điền)",
         studentId: "26127060",
         introduction: "[MẪU - Giới thiệu bản thân thành viên 2: Người chuyên nghĩ ra các kịch bản hài hước cho nhóm.]",
-        hobbies: "[MẪU - Sở thích: Viết lách, xem phim, đọc truyện...]",
+        hobbies: "[MẪU - Sở thích: Nghe nhạc, xem phim, đọc truyện...]",
         strengths: "[MẪU - Điểm mạnh: Sáng tạo nội dung, viết kịch bản, bắt trend nhanh...]",
         tasks: "[MẪU - Nhiệm vụ trong nhóm: Xây dựng kịch bản tiểu phẩm và nội dung thuyết trình.]",
         extraInfo: "[MẪU - Thông tin bổ sung: Cung hoàng đạo / Châm ngôn sống]"
