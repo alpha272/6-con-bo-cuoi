@@ -170,7 +170,7 @@ const documentsInfo = [
     {
         type: "excel",
         badge: "XLSX",
-        title: "Bảng tính Excel (.xlsx) - Dữ liệu & Tiến độ",
+        title: "Bảng kế hoạch & Tiến độ",
         description: "Bảng kế hoạch - Gantt Chart nhóm 08",
         url: EXCEL_FILE_URL
     }
