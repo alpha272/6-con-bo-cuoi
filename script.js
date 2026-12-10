@@ -56,11 +56,11 @@ const members = [
         nickname: "Bò Điên",
         role: "Thành Viên",
         studentId: "26127359",
-        introduction: "Phú Ngao(asernal).",
-        hobbies: "Thích chơi phi phai",
-        strengths: "Hợp tác tốt với các thành viên trong nhóm - nhiều ý tưởng thú vị",
-        tasks: "-Đóng phim, cải tiến kịch bản - đảm nhân vai trò thuyết trình của nhóm",
-        extraInfo: "chơi phi phai dở"
+        introduction: "Tôi tên Phú",
+        hobbies: "Nghe nhạc, hát, chơi thể thao",
+        strengths: "Tích cực, tấu hài đem lại tiến cười cho mọi người",
+        tasks: "Đóng phim, cải tiến kịch bản - đảm nhân vai trò thuyết trình của nhóm",
+        extraInfo: "Hát <RẤT> hay"
         
     },
     {
@@ -69,11 +69,11 @@ const members = [
         nickname: "Bò ít nói",
         role: "Thành Viên",
         studentId: "26127299",
-        introduction: "Thành viên bí ấn nhất của nhóm lúc nào cx có mặt nhưng mà ko thấy đâu",
-        hobbies: "Ngủ",
+        introduction: "Thành viên bí ấn nhất của nhóm lúc nào cx có mặt nhưng mà ko ai thấy",
+        hobbies: "Chơi game, Nghe nhạc",
         strengths: "Đóng góp nhiều ý tưởng thú vị cho nhóm",
         tasks: "Đóng góp ý tưởng kịch bản video - đóng phim - làm web",
-        extraInfo: "Quá bí ẩn không biết thêm thông tin gì"
+        extraInfo: "Trầm"
     },
     {
         name: "Lê Minh Chiến",
@@ -94,11 +94,11 @@ const members = [
         nickname: "Bò biết bay",
         role: "Thành viên",
         studentId: "26127426",
-        introduction: "Nói nhiều nhất nhóm 08",
-        hobbies: "Thích chơi game",
-        strengths: "Đóng góp ý tưởng cho nhóm - Báo deadline cho nhóm",
+        introduction: "Biết bay",
+        hobbies: "Thích chơi game, Nghe nhạc, Làm Toán",
+        strengths: "Hên",
         tasks: "Làm web - Lên ý tưởng video - Đóng phim",
-        extraInfo: "Không có thời gian chơi game"
+        extraInfo: "Điểm yếu: xui nhiều hơn hên"
     },
     {
         name: "Phạm Hoàng Anh Tú",
