@@ -7,18 +7,18 @@
 // ===== 1. THÔNG TIN CHUNG CỦA NHÓM =====
 const groupInfo = {
     name: "6 CON BÒ CƯỜI",
-    logo: "images/group-logo.png",      // <-- THAY ĐƯỜNG DẪN ẢNH LOGO NHÓM
-    cover: "images/group-photo.jpg",    // <-- THAY ĐƯỜNG DẪN ẢNH TẬP THỂ NHÓM
+    logo: "images/group-logo.png",      // <-- ĐƯỜNG DẪN ẢNH LOGO NHÓM
+    cover: "images/group-photo.jpg",    // <-- ĐƯỜNG DẪN ẢNH TẬP THỂ NHÓM
     slogan: "6 Cá tính- Một nụ cười - Vạn Ý Tưởng",
     description: "Nhóm 08 là một tập thể gồm 6 thành viên với 6 cá tính, màu sắc và các thế mạnh khác nhau. Với tinh thần đoàn kết, nhiệt huyết và không ngại thử thách, mỗi thành viên đều góp một phần sức lực để cùng nhau học hỏi, phát triển và chinh phục những mục tiêu chung. Dù đôi lúc có những ý kiến trái chiều, nhưng chính sự khác biệt ấy lại làm nên nét đặc biệt của nhóm.",
     detailedIntro: "Nhóm được thành lập một cách tình cờ với cái tên 6 con bò cười với mong muốn là và cười vừa hoàn thành tốt nhiệm vụ được giao"
 };
 
-// ===== 2. CÁC CARD GIỚI THIỆU (MỤC TIÊU - TINH THẦN - PHƯƠNG CHÂM) =====
+
 const aboutPillars = [
     {
         icon: "🎯",
-        accent: "yellow", // Chọn: "yellow", "green", hoặc "orange"
+        accent: "yellow",
         title: "Mục tiêu của nhóm",
         content: "Hoàn thành đồ án học tập, tạo ra sản phẩm sáng tạo và lưu giữ thật nhiều kỷ niệm đẹp."
     },
@@ -36,11 +36,11 @@ const aboutPillars = [
     }
 ];
 
-// ===== 3. THÔNG TIN 6 THÀNH VIÊN (SỬA ĐẦY ĐỦ CHO TỪNG NGƯỜI) =====
+
 const members = [
     {
         name: "Mạch Chấn Huy",
-        image: "images/member-1.jpg",               // <-- THAY ẢNH ĐẠI DIỆN THÀNH VIÊN 1
+        image: "images/member-1.jpg",               
         nickname: "Bò Trưởng",
         role: "Nhóm trưởng",
         studentId: "26127174",
@@ -52,7 +52,7 @@ const members = [
     },
     {
         name: "Nguyễn Quốc Phú",
-        image: "images/member-4.jpg",               // <-- THAY ẢNH ĐẠI DIỆN THÀNH VIÊN 4
+        image: "images/member-4.jpg",             
         nickname: "Bò Điên",
         role: "Thành Viên",
         studentId: "26127359",
@@ -65,11 +65,11 @@ const members = [
     },
     {
         name: "Huỳnh Nhật Nam",
-        image: "images/member-3.jpg",               // <-- THAY ẢNH ĐẠI DIỆN THÀNH VIÊN 3
+        image: "images/member-3.jpg",              
         nickname: "Bò ít nói",
         role: "Thành Viên",
         studentId: "26127299",
-        introduction: "Thành viên bí ấn nhất của nhóm lúc nào cx có mặt nhưng mà ko ai thấy",
+        introduction: "Bí ấn nhất của nhóm lúc nào cx có mặt nhưng mà ko ai thấy",
         hobbies: "Chơi game, Nghe nhạc",
         strengths: "Đóng góp nhiều ý tưởng thú vị cho nhóm",
         tasks: "Đóng góp ý tưởng kịch bản video - đóng phim - làm web",
@@ -77,11 +77,11 @@ const members = [
     },
     {
         name: "Lê Minh Chiến",
-        image: "images/member-2.jpg",               // <-- THAY ẢNH ĐẠI DIỆN THÀNH VIÊN 2
+        image: "images/member-2.jpg",               
         nickname: "Bò Bắt Cóc",
         role: "Thành Viên",
         studentId: "26127060",
-        introduction: "Đang cập nhật giới thiệu (3 năm trc)",
+        introduction: "Đang cập nhật giới thiệu",
         hobbies: "Nghe nhạc, đọc sách, thể thao ",
         strengths: "Tiết kiệm năng lượng cho Trái Đất bằng cách nằm yên một chỗ.",
         tasks: "Thiết kế sản phẩm - đóng phim - làm website",
@@ -90,19 +90,19 @@ const members = [
     },
     {
         name: "Phạm Minh Thành",
-        image: "images/member-5.jpg",               // <-- THAY ẢNH ĐẠI DIỆN THÀNH VIÊN 5
+        image: "images/member-5.jpg",              
         nickname: "Bò biết bay",
         role: "Thành viên",
         studentId: "26127426",
-        introduction: "Biết bay",
-        hobbies: "Thích chơi game, Nghe nhạc, Làm Toán",
+        introduction: "Dễ bắt chuyện, làm quen, và là thành viên duy nhất biết bay.",
+        hobbies: "Chơi game, Nghe nhạc, Ngắm cảnh",
         strengths: "Hên",
         tasks: "Làm web - Lên ý tưởng video - Đóng phim",
         extraInfo: "Điểm yếu: xui nhiều hơn hên"
     },
     {
         name: "Phạm Hoàng Anh Tú",
-        image: "images/member-6.jpg",               // <-- THAY ẢNH ĐẠI DIỆN THÀNH VIÊN 6
+        image: "images/member-6.jpg",            
         nickname: "Bò viên",
         role: "Thành viên",
         studentId: "26127489",
@@ -114,48 +114,44 @@ const members = [
     }
 ];
 
-// ===== 4. VIDEO TIỂU PHẨM CỦA NHÓM =====
-// Hỗ trợ cả link YouTube (https://www.youtube.com/watch?v=... hoặc https://youtu.be/...)
-// LẪN đường dẫn file video trực tiếp (ví dụ: "videos/tieu-pham-1.mp4")
 const videos = [
     {
         title: "Người Nhắc Nhở Vô Hình - Nhóm 08 - 26C05",
-        url: "https://www.youtube.com/watch?v=Tg7gT9Txp8E", // Ví dụ: "https://www.youtube.com/watch?v=dQw4w9WgXcQ" hoặc "videos/tieu-pham.mp4"
+        url: "https://www.youtube.com/watch?v=Tg7gT9Txp8E",
         duration: "04:42",
         category: "Tiểu phẩm chính",
         description: "Tiểu phẩm người nhắc nhở vô hình vừa để giới thiệu sản phẩm vừa muốn gởi gắm về giá trị và ý thức cho người xem về ý thức khi tham gia giao thông"
     }
 ];
 
-// ===== 5. THƯ VIỆN HÌNH ẢNH HOẠT ĐỘNG =====
+
 const activities = [
     {
-        image: "images/activity-1.jpg",             // <-- THAY ẢNH HOẠT ĐỘNG 1
+        image: "images/activity-1.jpg",           
         caption: "Ảnh 1 - Mô hình sản phẩm CAMERA edge AI của nhóm"
     },
     {
-        image: "images/activity-2.jpg",             // <-- THAY ẢNH HOẠT ĐỘNG 2
+        image: "images/activity-2.jpg",            
         caption: "Ảnh 2 - Nhóm thuyết trình về mindmap"
     },
     {
-        image: "images/activity-3.jpg",             // <-- THAY ẢNH HOẠT ĐỘNG 3
+        image: "images/activity-3.jpg",             
         caption: "Ảnh 3 - Giây phút cuối cùng của sản phẩm nhóm trong hoạt động thả trứng"
     },
     {
-        image: "images/activity-4.jpg",             // <-- THAY ẢNH HOẠT ĐỘNG 4
+        image: "images/activity-4.jpg",             
         caption: "Ảnh 4 - Sản phẩm và kết quả hoạt động thả trứng"
     },
     {
-        image: "images/activity-5.jpg",             // <-- THAY ẢNH HOẠT ĐỘNG 5
+        image: "images/activity-5.jpg",            
         caption: "Ảnh 5: Mô hình cầu trong hoạt động xây cầu"
     },
     {
-        image: "images/activity-6.jpg",             // <-- THAY ẢNH HOẠT ĐỘNG 6
+        image: "images/activity-6.jpg",           
         caption: "Ảnh 6 - Poster của nhóm"
     }
 ];
 
-// ===== 6. ĐƯỜNG DẪN TÀI LIỆU CỦA NHÓM (BẠN DÁN LINK GOOGLE DRIVE / ONEDRIVE VÀO ĐÂY) =====
 const WORD_FILE_URL = "https://docs.google.com/document/d/1und56mO2clesU91FvFtcoeQPKtx2zhuFN2P9Nf-rIV0/edit?tab=t.0";
 const EXCEL_FILE_URL = "https://docs.google.com/spreadsheets/d/1ZYIvjzcGw5eNdSwNfDByBooPNevwcEpHvWLkNybq46g/edit?gid=841161380#gid=841161380";
 
@@ -176,19 +172,12 @@ const documentsInfo = [
     }
 ];
 
-// ===== 7. THÔNG TIN Ở FOOTER =====
 const footerInfo = {
     shortIntro: "Website lưu giữ dấu ấn, sản phẩm của nhóm 6 CON BÒ CƯỜI năm 2026."
 };
 
 
-/* =========================================================================
-   =========================================================================
-   PHẦN 2: MÃ NGUỒN HIỂN THỊ & TƯƠNG TÁC (KHÔNG CẦN CHỈNH SỬA PHẦN NÀY)
-   =========================================================================
-   ========================================================================= */
 
-// Tạo ảnh SVG thay thế tự động khi chưa có file ảnh thật trong thư mục images/
 function createPlaceholderSVG(labelText, bgColor = "#FFF3C4", accentColor = "#FF7A1A") {
     const safeText = String(labelText).replace(/[<>&"']/g, "");
     const svg = `
@@ -204,7 +193,6 @@ function createPlaceholderSVG(labelText, bgColor = "#FFF3C4", accentColor = "#FF
     return "data:image/svg+xml;charset=UTF-8," + encodeURIComponent(svg);
 }
 
-// Gắn ảnh an toàn có fallback SVG nếu chưa tìm thấy file
 function setImageWithFallback(imgElement, srcPath, fallbackLabel, bg = "#FFF3C4", accent = "#FF7A1A") {
     imgElement.src = srcPath;
     imgElement.onerror = function () {
@@ -213,7 +201,6 @@ function setImageWithFallback(imgElement, srcPath, fallbackLabel, bg = "#FFF3C4"
     };
 }
 
-// Hiển thị Toast thông báo
 let toastTimer = null;
 function showToast(message) {
     const toast = document.getElementById("toast-notification");
@@ -226,14 +213,13 @@ function showToast(message) {
     }, 3400);
 }
 
-// Kiểm tra chuỗi có phải placeholder chưa thay hay không
+
 function isPlaceholderValue(value) {
     if (!value) return true;
     const trimmed = value.trim();
     return trimmed === "" || trimmed.startsWith("THAY_") || trimmed.startsWith("[MẪU");
 }
 
-// Phân tích link YouTube thành Embed URL
 function parseYouTubeEmbedUrl(url) {
     if (!url) return null;
     const regExp = /(?:youtube\.com\/(?:watch\?v=|embed\/|shorts\/)|youtu\.be\/)([a-zA-Z0-9_-]{11})/;
@@ -244,9 +230,7 @@ function parseYouTubeEmbedUrl(url) {
     return null;
 }
 
-// =========================================================================
-// RENDER THÔNG TIN NHÓM & HERO & ABOUT
-// =========================================================================
+
 function renderGroupInfo() {
     document.getElementById("header-name").textContent = groupInfo.name;
     document.getElementById("hero-title").textContent = groupInfo.name;
@@ -274,9 +258,7 @@ function renderAboutPillars() {
     });
 }
 
-// =========================================================================
-// RENDER 6 THÀNH VIÊN & MODAL CHI TIẾT
-// =========================================================================
+
 let currentMemberIndex = 0;
 
 function renderMembers() {
