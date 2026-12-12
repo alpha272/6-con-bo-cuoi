@@ -46,9 +46,9 @@ const members = [
         studentId: "26127174",
         introduction: "Là một người hướng nội học lớp 26C05",
         hobbies: "Thể thao, nghe nhạc",
-        strengths: "Không có điểm yếu",
+        strengths: "Không có",
         tasks: "Phân công công việc, kiểm tra tiến độ và kết nối mọi người.",
-        extraInfo: "Điểm yếu là ko có điểm mạnh"
+        extraInfo: "Lãnh đạo tốt"
     },
     {
         name: "Nguyễn Quốc Phú",
@@ -56,11 +56,11 @@ const members = [
         nickname: "Bò Điên",
         role: "Thành Viên",
         studentId: "26127359",
-        introduction: "Tôi tên Phú",
+        introduction: "Họ tên đầy đủ là Nguyễn Quốc Phú, có thể gọi mình là Phú Fancy.",
         hobbies: "Nghe nhạc, hát, chơi thể thao",
         strengths: "Tích cực, tấu hài đem lại tiến cười cho mọi người",
         tasks: "Đóng phim, cải tiến kịch bản - đảm nhân vai trò thuyết trình của nhóm",
-        extraInfo: "Hát <RẤT> hay"
+        extraInfo: "Hát rất hay"
         
     },
     {
@@ -69,11 +69,11 @@ const members = [
         nickname: "Bò ít nói",
         role: "Thành Viên",
         studentId: "26127299",
-        introduction: "Bí ấn nhất của nhóm lúc nào cx có mặt nhưng mà ko ai thấy",
+        introduction: "Khá trầm tính và ít nói",
         hobbies: "Chơi game, Nghe nhạc",
         strengths: "Đóng góp nhiều ý tưởng thú vị cho nhóm",
         tasks: "Đóng góp ý tưởng kịch bản video - đóng phim - làm web",
-        extraInfo: "Trầm"
+        extraInfo: "Có nhiều ý tưởng thú vị cho nhóm"
     },
     {
         name: "Lê Minh Chiến",
@@ -81,11 +81,11 @@ const members = [
         nickname: "Bò Bắt Cóc",
         role: "Thành Viên",
         studentId: "26127060",
-        introduction: "Đang cập nhật giới thiệu",
+        introduction: "Sống đơn giản thích lắng nghe người khác.",
         hobbies: "Nghe nhạc, đọc sách, thể thao ",
         strengths: "Tiết kiệm năng lượng cho Trái Đất bằng cách nằm yên một chỗ.",
         tasks: "Thiết kế sản phẩm - đóng phim - làm website",
-        extraInfo: "Ma Kết"
+        extraInfo: "Cung Ma Kết"
         
     },
     {
@@ -94,11 +94,11 @@ const members = [
         nickname: "Bò biết bay",
         role: "Thành viên",
         studentId: "26127426",
-        introduction: "Dễ bắt chuyện, làm quen, và là thành viên duy nhất biết bay.",
+        introduction: "Dễ bắt chuyện, làm quen.",
         hobbies: "Chơi game, Nghe nhạc, Ngắm cảnh",
         strengths: "Hên",
         tasks: "Làm web - Lên ý tưởng video - Đóng phim",
-        extraInfo: "Điểm yếu: xui nhiều hơn hên"
+        extraInfo: "Đôi khi xui nhiều hơn hên."
     },
     {
         name: "Phạm Hoàng Anh Tú",
@@ -110,7 +110,7 @@ const members = [
         hobbies: "Nghe nhạc và xem phim vào thời gian rảnh",
         strengths: "Cẩn thận và tỉ mỉ",
         tasks: "Đóng góp ý tưởng - thiết kế poster - Tạo mô hình sản phẩm",
-        extraInfo: "Thành viên 26C05 khoa CNTT"
+        extraInfo: "Cung cấp nhiều ý tưởng thú vị cho nhóm"
     }
 ];
 
